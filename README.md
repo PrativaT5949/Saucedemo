@@ -57,8 +57,6 @@ Actual Result: User was redirected to the products page successfully.
 
 Status: Pass
 
----
-
 ### TC02 - Failed Login Test
 
 **What I'm testing:** Login should fail and show an error message when credentials are wrong.
@@ -76,8 +74,6 @@ Actual Result: Error message was displayed correctly and login was blocked.
 
 Status: Pass
 
----
-
 ### TC03 - Add to Cart Test
 
 **What I'm testing:** A product can be added to the cart after logging in.
@@ -93,8 +89,6 @@ Expected Result: Cart icon badge shows "1", meaning the product got added succes
 Actual Result: Cart badge updated to "1" as expected.
 
 Status: Pass
-
----
 
 ### TC04 - Checkout Test
 
@@ -140,7 +134,7 @@ I split the code into pages and tests instead of putting everything in one file.
 
 ```bash
 git clone <repo-url>
-cd sauce-demo-automation
+cd SauceDemo
 ```
 
 2. Create a virtual environment and activate it
